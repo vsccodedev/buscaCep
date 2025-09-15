@@ -1,0 +1,79 @@
+
+body {
+    background-color: #eee;
+}
+
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    justify-content: center;
+    margin-bottom: 30px;
+    color: slategrey;
+}
+
+.container {
+    max-width: 380px;
+    padding: 15px 35px 45px;
+    margin: 0 auto;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-group {
+    position: relative;
+    font-size: 16px;
+    height: auto;
+    padding: 10px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+
+/* BOTÕES */
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#btnPesquisar {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;;
+}
+
+#btnPesquisar:hover {
+    background-color: #45a049;
+}
+
+#btnLimpar {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#btnLimpar:hover {
+    background-color: #da190b;
+}
+
+#btnPesquisar + #btnLimpar {
+    margin-left: 10px;
+}
+
